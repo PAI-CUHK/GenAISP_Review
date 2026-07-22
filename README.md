@@ -56,26 +56,6 @@ Database-specific query syntax is generated automatically by the search script.
 
 ### 2. Screening
 
-Place the consolidated search records in the screening output directory as:
-
-```text
-screening_results.jsonl
-screening_results.csv
-```
-
-Run the screening preparation scripts in this order:
-
-```bash
-python screen/remove_preprints.py
-python screen/deduplicate_titles.py
-```
-
-This creates the primary screening input:
-
-```text
-screening_results_no_preprints_title_dedup.jsonl
-```
-
 To start the inclusion-screening application, place `app.py`, `index.html`, and the screening JSONL file in the same directory, then run:
 
 ```bash
