@@ -14,7 +14,6 @@ This repository contains the reproducibility code used for a scoping review and 
 │   └── Effect-size derivation, random-effects meta-analysis, sensitivity analyses, and forest-plot outputs
 ├── figure/
 │   └── Scripts used to generate the manuscript and supplementary figures
-├── workflow_paths.py
 └── README.md
 ```
 
